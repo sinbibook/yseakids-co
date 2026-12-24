@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.1.0",
-    "generatedAt": "2026-12-24T05:57:11.105189386Z",
+    "version": "1.2.0",
+    "generatedAt": "2026-12-24T05:57:30.451791706Z",
     "templateType": "trip_kids1",
     "propertyId": "fedb6fb3-7853-4d48-b095-743636a4e00d",
     "homepageId": "01a24f95-5f94-79c6-8fa5-5cbf57de64cc"
@@ -2876,9 +2876,9 @@
       },
       "theme": {
         "font": {
+          "koMain": null,
           "koSub": null,
-          "enMain": null,
-          "koMain": null
+          "enMain": null
         },
         "color": null
       },
